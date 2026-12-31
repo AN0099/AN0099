@@ -4,17 +4,18 @@ Prompt engineering shapes what an agent is told, and harness engineering shapes 
 
 ## Toothpaste Kit
 
-[Toothpaste Kit](https://github.com/AN0099/toothpaste-kit) is a skill library, a relay protocol for passing work between agents, and one gate script that CI and contributors run as the same file. It is the first project of Bridle Works, which I started in September 2026. The kit is pre-alpha, Apache-2.0 licensed, and I use it every day.
+[Toothpaste Kit](https://github.com/AN0099/toothpaste-kit) is a skill library, a relay protocol for passing work between agents, and one gate script that CI and contributors run as the same file. It is the first project of Bridle Works, which I started in September 2026. The kit is alpha, Apache-2.0 licensed, and I use it every day.
 
 Releases are archived on Zenodo under [10.5281/zenodo.22850481](https://doi.org/10.5281/zenodo.22850481), and the project is listed with OpenSSF Best Practices. Every check in its gate script has a selftest that plants an input it must catch, so a clean run comes from a check shown able to fail.
 
 ## Before this
 
-I spent more than two years at Seattle Children's Hospital, first on patient watch in the Emergency Department's mental health unit, then in internal patient transport, triaging requests from across the hospital by the priorities department managers had agreed. Earlier, I taught martial arts to students from age four to adult. The agent systems I design copy two habits from those jobs: one named owner at each handoff, and a check on every piece of work by someone other than whoever did it.
+I spent more than two years at Seattle Children's Hospital, first on patient watch in the Emergency Department's mental health unit, then in internal patient transport, triaging requests from across the hospital by the priorities department managers had agreed. Earlier, I taught martial arts to students from age four to adult, in addition to a variety of odd-jobs such as barista interspersed throughout the years.
 
-I also take independent IT and security work. The current job is a household network upgrade.
+I'm more of a generalist than a specialist and I'm better at information retrieval than memorization. I am a big proponent of intersectional, cross-domain thinking and believe that many great innovators "steal" readily and publicly, so feel free to steal some of my ideas, because I'll definitely steal yours (with credit of course).
+
+I take independent IT and security work in addition to general consulting. Also open to FOSS or private collaboration in general, just contact me and we can discuss details. Don't worry, I only bite when frightened, so as long as you don't make any sudden movement's we'll be good.
 
 ## Tools
 
-Bash, Python and PowerShell for scripts; Git, the GitHub CLI and GitHub Actions for CI; Claude Code for agent work; Podman, toolbox and Docker Compose for containers; Proxmox and XCP-ng for virtualization; pfSense, OpenWRT and Tailscale for networks; Bluefin, Ubuntu Server and Windows as hosts; systemd, SSH, tmux, just and btrbk day to day; Hugo and Obsidian for writing.
-
+Bash, Python and PowerShell for scripts; Git, the GitHub CLI and GitHub Actions for CI; Claude Code and Codex for agent work; Podman, toolbox and Docker Compose for containers; Proxmox and XCP-ng for virtualization; pfSense, OpenWRT and Tailscale/Wireguard for networks; currently running Bluefin, Ubuntu Server and Windows as hosts; IDE of choice is VScode, but 90% of my time is just spent in the CLI using vim, mosh, tmux, and just or reading markdown; Hugo and Obsidian for writing. Working on learning Saltstack, Go, math for ML/CS, and a few other rabbit holes I'll talk your ear off about if you let me.
