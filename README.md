@@ -6,7 +6,7 @@ Among the many buzzwords that have sprung up, the industry has largely agreed th
 
 [Toothpaste Kit](https://github.com/AN0099/toothpaste-kit) is a set of controls and a methodology distributed in the form of a skill library, a relay protocol for passing work between agents, and one gate script that CI and contributors run as the same file. It is primarily designed as an example of how you might develop a system like this, but is also directly usable as-is in it's current state. It is the first project of Bridle Works, which I started in September 2026. The kit is alpha, Apache-2.0 licensed, and I use it every day.
 
-Releases are archived on Zenodo under [10.5281/zenodo.22850481](https://doi.org/10.5281/zenodo.22850481), and the project is listed with OpenSSF Best Practices. Every check in its gate script has a selftest that plants an input it must catch, so a clean run comes from a check shown able to fail. Actively seeking additional contributors/maintainers to increase the bus-factor above one.
+Releases are archived on Zenodo under [10.5281/zenodo.22850481](https://doi.org/10.5281/zenodo.22850481), and the project is listed with OpenSSF Best Practices. Every check in its gate script has a selftest that plants an input it must catch, so a clean run comes from a check shown able to fail. Actively seeking additional contributors/maintainers to increase the bus-factor above one. It is, and will always be, both free and open-source. The end goal would be to handoff ownership to an upstream foundation such as the LF/CNCF/AAIF in order to ensure that promise is kept, but for now you'll just have to trust me.
 
 ## Before this
 
@@ -18,6 +18,6 @@ I take independent IT and security work in addition to general consultation. Als
 
 ## Tools
 
-Bash, Python and PowerShell for scripts; Git, the GitHub CLI and GitHub Actions for CI; Claude Code, Codex, and custom harnesses for agent work; Podman, toolbox and Docker Compose for containers; Proxmox and XCP-ng for virtualization; pfSense, OpenWRT and Tailscale/Wireguard for networks; currently running Bluefin, Ubuntu Server and Windows as hosts; IDE of choice is VScode, but 90% of my time is just spent in the CLI using vim, mosh, tmux, and just or reading markdown; Hugo and Obsidian for writing.
+Bash, Python and PowerShell for scripts; Git, the GitHub CLI and GitHub Actions for CI; Claude Code, Codex, and custom harnesses for agent work; Podman, toolbox and Docker Compose for containers; Proxmox and XCP-ng for virtualization; pfSense, OpenWRT and Tailscale/Wireguard for networks; currently running Bluefin, Ubuntu Server and Windows as hosts; IDE of choice is VScode, but 90% of my time is just reading markdown or spent in the CLI using vim, mosh, tmux, and just; CommonMark, Hugo, and Obsidian for writing (transitioning from LogSeq to Cbsidian, open to suggestions); LaTeX if I want to do silly things in the margins.
 
-Working on learning Go, Saltstack, and Kubernetes; brushing up on math and programming I should have learned a decade ago for ML/CS; diving into the nightmare that is human system integration; and several other rabbit holes I'll talk your ear off about if you let me.
+Working on learning Go, Saltstack, and Kubernetes; brushing up on math and programming I should have learned a decade ago for ML/CS; diving into the logistical nightmare that is systems programming and human systems integration; and several other rabbit holes I'll talk your ear off about if you let me.
