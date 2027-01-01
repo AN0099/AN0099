@@ -1,6 +1,6 @@
 # Aidan Naveja
 
-Among the many buzzwords that have sprung up, the industry has largely agreed that "prompt engineering" shapes what a model is told, and "harness engineering" shapes what an agent can do. In contrast, I work on what I playfully call "operator engineering": tools for the person who runs the agents, notices when the machine is not working, and knows what to do. That means state they can read, mistakes that are cheap to undo, a reliable stop, a check on everything before it leaves the machine, and actions that only an authorized person can make.
+Among the many buzzwords that have sprung up, the industry has largely agreed that "prompt engineering" shapes what a model is told, and "harness engineering" shapes what an agent can do. Building on terms, I work on what I playfully call "operator engineering": tools and documentation for the person who runs the agents, notices when the machine is not working, and knows what to do. That means a reliable stop, state they can read, mistakes that are cheap to undo, a check on everything before it leaves the machine, and actions that only an authorized person can make.  
 
 ## Toothpaste Kit
 
@@ -18,4 +18,6 @@ I take independent IT and security work in addition to general consultation. Als
 
 ## Tools
 
-Bash, Python and PowerShell for scripts; Git, the GitHub CLI and GitHub Actions for CI; Claude Code and Codex for agent work; Podman, toolbox and Docker Compose for containers; Proxmox and XCP-ng for virtualization; pfSense, OpenWRT and Tailscale/Wireguard for networks; currently running Bluefin, Ubuntu Server and Windows as hosts; IDE of choice is VScode, but 90% of my time is just spent in the CLI using vim, mosh, tmux, and just or reading markdown; Hugo and Obsidian for writing. Working on learning Saltstack, Go, math for ML/CS, and a few other rabbit holes I'll talk your ear off about if you let me.
+Bash, Python and PowerShell for scripts; Git, the GitHub CLI and GitHub Actions for CI; Claude Code, Codex, and custom harnesses for agent work; Podman, toolbox and Docker Compose for containers; Proxmox and XCP-ng for virtualization; pfSense, OpenWRT and Tailscale/Wireguard for networks; currently running Bluefin, Ubuntu Server and Windows as hosts; IDE of choice is VScode, but 90% of my time is just spent in the CLI using vim, mosh, tmux, and just or reading markdown; Hugo and Obsidian for writing.
+
+Working on learning Go, Saltstack, and Kubernetes; brushing up on math and programming I should have learned a decade ago for ML/CS; diving into the nightmare that is human system integration; and several other rabbit holes I'll talk your ear off about if you let me.
