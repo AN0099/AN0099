@@ -14,7 +14,7 @@ I spent more than two years at Seattle Children's Hospital, first on patient wat
 
 I'm more of a generalist than a specialist and I'm better at information retrieval than memorization. I am a big proponent of intersectional, cross-domain thinking and believe that many great innovators "steal" readily and publicly, so feel free to steal some of my ideas, because I'll definitely steal yours (with credit of course).
 
-I take independent IT and security work in addition to general consulting. Also open to FOSS or private collaboration in general, just contact me and we can discuss details. Don't worry, I only bite when frightened, so as long as you don't make any sudden movement's we'll be good.
+I take independent IT and security work in addition to general consulting. Also open to FOSS or private collaboration in general, just contact me and we can discuss details. Don't worry, I only bite when frightened, so as long as you don't make any sudden movements we'll be good.
 
 ## Tools
 
